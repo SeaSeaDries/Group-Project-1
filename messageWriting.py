@@ -15,7 +15,7 @@ class Message:
         chat_name.sort()
         
         home = os.path.expanduser("~")
-        chat_folder = os.path.join(home, "MessageProject", "Chats")
+        chat_folder = os.path.join(home, "Documents", "USAO-Enigma-Messenger-Repo", "Chats")
         os.makedirs(chat_folder, exist_ok=True)
         chat_file = os.path.join(chat_folder,  f"[{chat_name[0]}]-[{chat_name[1]}].txt")
         
