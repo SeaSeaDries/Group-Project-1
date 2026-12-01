@@ -13,7 +13,12 @@ class Message:
         recipient = input("Chat with: ")
         chat_name = [self.user, recipient]
         chat_name.sort()
-        chat_file = f"[{chat_name[0]}]-[{chat_name[1]}].txt"
+        
+        home = os.path.expanduser("~")
+        chat_folder = os.path.join(home, "MessageProject", "Chats")
+        os.makedirs(chat_folder, exist_ok=True)
+        chat_file = os.path.join(chat_folder,  f"[{chat_name[0]}]-[{chat_name[1]}].txt")
+        
         return chat_file
         
     

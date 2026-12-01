@@ -1,8 +1,7 @@
-#getting the english words
 import re
 
 
-
+#getting the english words
 def load_words():
     with open('words_alpha.txt') as word_file:
         valid_words = set(word_file.read().split())
